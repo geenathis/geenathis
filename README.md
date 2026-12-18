@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Senior Technical Engineer · Tech Lead · Product Builder</strong><br />
-  Building dependable software where business processes, people, and technology meet.
+  Building practical software solutions for enterprise teams, connected operations and real-world delivery.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ### Hello, I'm Isuru 👋
 
-I turn complicated business and engineering operations into software people can rely on. In my **10th year in technology**, I work across **discovery, architecture, development, integration, UAT and delivery** — from enterprise platforms to connected industrial systems.
+I turn complicated business and engineering operations into software people can rely on. In my **10th year in technology** (since July 2017), I work across **discovery, architecture, development, integration, UAT and delivery** — from enterprise platforms to connected industrial systems.
 
 | Experience at a glance | |
 | :--- | :--- |
@@ -46,12 +46,25 @@ I turn complicated business and engineering operations into software people can 
 ### Selected work
 
 - **HRM & Payroll:** Designed and delivered a system used to process payroll for more than 5,000 employees.
-- **Field collection operations:** Led technical work across supplier onboarding, field workflows, laboratory checks, approvals and audit traceability.
-- **Weighbridge automation:** Integrated different generations of terminals with desktop software and a cloud-based system.
-- **Industrial IoT & engineering projects:** Connected operational devices and data, while coordinating engineering-related technology and asset management work.
+- **Field latex collection and supplier payments:** Took end-to-end technical ownership from requirements and workflow design through development and local UAT, including supplier onboarding, offline collection, lab checks, Dry Kg calculations, approvals and audit traceability.
+- **Weighbridge automation:** Delivered an Electron desktop and cloud-based integration for legacy and modern terminals across different serial configurations.
+- **Industrial IoT, engineering projects and asset management:** Worked with connected devices and operational data; led technical coordination and asset management requirements and implementation.
 - **Healthcare & hospital management:** Worked on healthcare systems and patient-facing operational workflows.
-- **Dental systems:** Delivered bespoke dental practice workflows and contributed to separate dental platform product work.
-- **E-commerce & service products:** Experience spanning commerce websites, automotive workshop management and venue booking.
+- **Dental systems:** Led a bespoke dental practice system covering appointments, clinical encounters, prescriptions and billing; product work on a separate reusable dental platform.
+- **E-commerce & service products:** Experience spanning commerce websites, automotive workshop management and sports venue booking.
+- **Custom ERP modules:** Built applications for internal business operations and complex workflows.
+- **Infrastructure & backup risk:** Assessed on-premises virtualization and backup risks and prepared server replacement and off-site disaster recovery recommendations.
+
+### Experience & education
+
+- **Lalan Rubber (Pvt) Ltd — Senior Technical Engineer** · Sep 2024–Present; Tech Lead responsibilities since Dec 2025.
+- **Ceylon Sprint (Pvt) Ltd — Chief Technology Officer** · Mar 2024–Present; architecture and delivery for digital products, websites and hosting.
+- **GoldyTaste (Pvt) Ltd — Director, Operations.**
+- **Lanka Property Web — Senior Software Engineer** · Oct 2023–Mar 2024; full-cycle delivery, architecture and mentoring.
+- **Lalan Rubber (Pvt) Ltd — Software Engineer** · Sep 2018–Sep 2023; HRM, payroll and custom ERP modules.
+- **Ministry of Education, Sri Lanka — IT Assistant (Programmer)** · Jul 2017–Sep 2018; website, MIS, webmail, infrastructure and user training.
+
+**Education:** MSc Computer Science (in progress), University of Sri Jayewardenepura · Master of Information Systems Management, University of Colombo · BSc (Hons) Business Information Systems, First Class, University of Wolverhampton.
 
 <p align="center">
   <a href="https://geenathis.github.io/"><strong>See the full portfolio →</strong></a>
