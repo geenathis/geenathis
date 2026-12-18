@@ -63,8 +63,9 @@ I turn complicated business and engineering operations into software people can 
 - **Lanka Property Web — Senior Software Engineer** · Oct 2023–Mar 2024; full-cycle delivery, architecture and mentoring.
 - **Lalan Rubber (Pvt) Ltd — Software Engineer** · Sep 2018–Sep 2023; HRM, payroll and custom ERP modules.
 - **Ministry of Education, Sri Lanka — IT Assistant (Programmer)** · Jul 2017–Sep 2018; website, MIS, webmail, infrastructure and user training.
+- **Perfect Software Solutions — Earlier software experience.**
 
-**Education:** MSc Computer Science (in progress), University of Sri Jayewardenepura · Master of Information Systems Management, University of Colombo · BSc (Hons) Business Information Systems, First Class, University of Wolverhampton.
+**Education:** MSc Computer Science (in progress), University of Sri Jayewardenepura · Master of Information Systems Management (MISM), University of Colombo · BSc (Hons) Business Information Systems, First Class, University of Wolverhampton.
 
 <p align="center">
   <a href="https://geenathis.github.io/"><strong>See the full portfolio →</strong></a>
