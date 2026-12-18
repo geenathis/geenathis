@@ -17,34 +17,41 @@
 
 ### Hello, I'm Isuru 👋
 
-I work across the full path from **business requirements and architecture** to **implementation, integration, UAT, and delivery**. Over 9 years in technology, I've built enterprise applications, connected industrial devices to software, and led complex operational systems through real-world use.
+I turn complicated business and engineering operations into software people can rely on. In my **10th year in technology**, I work across **discovery, architecture, development, integration, UAT and delivery** — from enterprise platforms to connected industrial systems.
 
 | Experience at a glance | |
 | :--- | :--- |
-| **9+ years** | Engineering and delivering business technology |
-| **5,000+ employees** | Served by an HRM and payroll system I designed and built |
+| **10th year in tech** | Building and delivering business systems since 2017 |
+| **5,000+ employees** | HRM and payroll platform designed and built end to end |
 | **10+ websites** | Delivered across client and product work |
+| **Enterprise → IoT** | Software, devices, operations and infrastructure in one engineering practice |
 
 ### What I build
 
 | Enterprise & product engineering | Connected operations |
 | :--- | :--- |
-| **Enterprise platforms** — HRM, payroll, ERP modules, asset management, healthcare and service workflows. | **Industrial integration** — weighbridge terminals, serial devices, biometric systems, PLC/SCADA connectivity and metering. |
-| **Technical delivery** — requirements, system architecture, stakeholder coordination, UAT and release planning. | **Infrastructure & reliability** — Windows/Linux, VMware, Active Directory, networking, backup, Docker and cloud deployment. |
+| **Enterprise platforms** — HRM, payroll, ERP modules, asset management, hospital/healthcare, e-commerce and service workflows. | **Industrial IoT** — weighbridge terminals, serial devices, biometrics, PLC/SCADA connectivity, sensors and metering. |
+| **Digital products** — bespoke dental practice software and separate reusable dental platform work, automotive workshop systems and venue booking. | **Engineering delivery** — requirements, architecture, technical leadership, stakeholder coordination, UAT and release planning. |
+| **Infrastructure & reliability** — Windows/Linux, VMware, Active Directory, networking, backup and cloud deployment. | **AI-assisted engineering** — LLM workflows, coding assistants and agents applied to software delivery. |
 
 ### Engineering toolkit
 
-**Applications:** Laravel · Node.js · React · Next.js · Electron.js · Prisma ORM · REST APIs · MySQL  
-**Delivery:** Architecture · Technical leadership · Docker · CI/CD · GitHub Actions · UAT  
-**Infrastructure:** DigitalOcean · AWS Lightsail · Azure · VMware · Aruba · Fortinet · Synology NAS  
-**AI-assisted engineering:** LLMs · AI agent workflows · GitHub Copilot · Cursor · OpenAI Codex
+**Languages & frameworks:** PHP · Laravel · JavaScript · TypeScript · Node.js · React · Next.js · Electron.js  
+**Data & integration:** MySQL · Prisma ORM · REST APIs · serial communications · biometric and weighbridge integration  
+**Industrial systems:** PLC connectivity · SCADA connectivity · electricity metering · basic Ladder Logic  
+**Delivery & DevOps:** System architecture · technical leadership · Docker · CI/CD · GitHub Actions · UAT · release planning  
+**Cloud & infrastructure:** DigitalOcean · AWS Lightsail · Azure · Windows Server · Linux · VMware · Active Directory · Aruba · Fortinet · Synology NAS · Veeam  
+**AI engineering:** LLM environment setup · AI agent workflows · ChatGPT · GitHub Copilot · Cursor · OpenAI Codex
 
 ### Selected work
 
 - **HRM & Payroll:** Designed and delivered a system used to process payroll for more than 5,000 employees.
 - **Field collection operations:** Led technical work across supplier onboarding, field workflows, laboratory checks, approvals and audit traceability.
 - **Weighbridge automation:** Integrated different generations of terminals with desktop software and a cloud-based system.
-- **Healthcare & service products:** Worked on dental practice workflows, healthcare applications, automotive workshop management and venue booking.
+- **Industrial IoT & engineering projects:** Connected operational devices and data, while coordinating engineering-related technology and asset management work.
+- **Healthcare & hospital management:** Worked on healthcare systems and patient-facing operational workflows.
+- **Dental systems:** Delivered bespoke dental practice workflows and contributed to separate dental platform product work.
+- **E-commerce & service products:** Experience spanning commerce websites, automotive workshop management and venue booking.
 
 <p align="center">
   <a href="https://geenathis.github.io/"><strong>See the full portfolio →</strong></a>
