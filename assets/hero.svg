@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Isuru Geenath, technical leader and enterprise systems engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset=".55" stop-color="#102132"/><stop offset="1" stop-color="#1a3b3b"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b9e879"/><stop offset="1" stop-color="#6dd7c1"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7cb4a5" stroke-opacity=".08"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <circle cx="1055" cy="176" r="177" fill="#b9e879" opacity=".08" filter="url(#glow)"/>
+  <circle cx="1055" cy="176" r="130" fill="none" stroke="#8fc6ad" stroke-opacity=".25"/>
+  <circle cx="1055" cy="176" r="95" fill="none" stroke="#8fc6ad" stroke-opacity=".48"/>
+  <circle cx="1055" cy="176" r="61" fill="#17393d" stroke="#b9e879" stroke-opacity=".64"/>
+  <path d="M944 117l-66-22m272 118 58 31M945 235l-80 40" stroke="#a4d9ad" stroke-opacity=".4" stroke-width="1.5"/>
+  <circle cx="878" cy="95" r="5" fill="#b9e879"/><circle cx="1208" cy="244" r="5" fill="#b9e879"/><circle cx="865" cy="275" r="5" fill="#b9e879"/>
+  <text x="1055" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="42" fill="#b9e879">&lt;/&gt;</text>
+  <rect x="60" y="54" width="9" height="9" rx="4.5" fill="#b9e879"/>
+  <text x="83" y="63" fill="#b9e879" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4">ENGINEER  /  LEAD  /  BUILDER</text>
+  <text x="60" y="165" fill="#f3f7f5" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-3">Isuru Geenath</text>
+  <rect x="60" y="183" width="265" height="5" rx="2.5" fill="url(#edge)"/>
+  <text x="60" y="233" fill="#d4e5e1" font-family="Arial, sans-serif" font-size="22">Enterprise systems. Connected operations.</text>
+  <text x="60" y="270" fill="#9db8b8" font-family="Arial, sans-serif" font-size="17">From complex requirements to software that works in practice.</text>
+  <text x="60" y="325" fill="#b9e879" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">ARCHITECTURE  ·  DELIVERY  ·  INDUSTRIAL INTEGRATION</text>
+  <rect x="1" y="1" width="1278" height="358" rx="19" fill="none" stroke="#4c766e" stroke-opacity=".45" stroke-width="2"/>
+</svg>
